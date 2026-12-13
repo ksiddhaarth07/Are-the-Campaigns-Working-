@@ -1,0 +1,69 @@
+{
+  "num_requests": 500,
+  "models": [
+    {
+      "provider": "Google Gemini API",
+      "model": "gemini-3.1-flash-lite",
+      "calls": 430,
+      "input_tokens": 5375000,
+      "output_tokens": 163400,
+      "total_tokens": 5538400,
+      "estimated_cost_usd": 0.452145
+    },
+    {
+      "provider": "Google Gemini API",
+      "model": "gemini-3.5-flash-lite",
+      "calls": 50,
+      "input_tokens": 625000,
+      "output_tokens": 19000,
+      "total_tokens": 644000,
+      "estimated_cost_usd": 0.0701
+    },
+    {
+      "provider": "NVIDIA NIM (OpenAI-Compatible)",
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "calls": 1596,
+      "input_tokens": 10314449,
+      "output_tokens": 442933,
+      "total_tokens": 10757382,
+      "estimated_cost_usd": 1.164325
+    },
+    {
+      "provider": "NVIDIA NIM (OpenAI-Compatible)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "calls": 37,
+      "input_tokens": 259652,
+      "output_tokens": 16855,
+      "total_tokens": 276507,
+      "estimated_cost_usd": 0.093065
+    }
+  ],
+  "by_purpose": {
+    "campaign_agent_resumed_gemini": {
+      "calls": 480,
+      "input_tokens": 6000000,
+      "output_tokens": 182400
+    },
+    "campaign_agent": {
+      "calls": 1633,
+      "input_tokens": 10574101,
+      "output_tokens": 459788
+    },
+    "vlm_creative": {
+      "calls": 179,
+      "input_tokens": 674043,
+      "output_tokens": 99987
+    }
+  },
+  "totals": {
+    "calls": 2113,
+    "input_tokens": 16574101,
+    "output_tokens": 642188,
+    "total_tokens": 17216289,
+    "avg_tokens_per_request": 34432.58,
+    "avg_input_tokens_per_request": 33148.2,
+    "avg_output_tokens_per_request": 1284.38,
+    "estimated_total_cost_usd": 1.7796,
+    "estimated_cost_per_request_usd": 0.003559
+  }
+}

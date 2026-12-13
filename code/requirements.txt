@@ -1,0 +1,6 @@
+﻿google-genai>=2.33.0
+openai>=1.50.0
+pydantic>=2.10.0
+python-dotenv>=1.0.1
+opencv-python-headless>=4.10.0
+tenacity>=9.0.0
